@@ -1,0 +1,98 @@
+/* ═══════════════════════════════════════════════════════
+   UCS Tanzania — DHIS2 Global Theme
+   Targets exact JSX class names from live instance
+   Upload via: POST /api/41/files/style (Content-Type: text/css)
+═══════════════════════════════════════════════════════ */
+
+/* ── HEADER BAR background ── */
+header.jsx-1294371968,
+header.jsx-1294371968 .jsx-1294371968.main {
+  background-color: #0b6e72 !important;
+}
+
+/* ── Header bar title text ── */
+div.jsx-2721515324 {
+  color: #ffffff !important;
+}
+
+/* ── Online status badge ── */
+div.jsx-2382375945.container.badge,
+div.jsx-2382375945.container.bar {
+  background: rgba(255,255,255,0.12) !important;
+  border-radius: 4px !important;
+}
+
+/* ── Apps grid + profile buttons hover ── */
+div.jsx-1351710017 button.jsx-1351710017:hover,
+div.jsx-3442481507.headerbar-profile button.jsx-3442481507.headerbar-profile-btn:hover {
+  background: rgba(255,255,255,0.15) !important;
+  border-radius: 4px !important;
+}
+
+/* ── Profile avatar circle — gold to match login branding ── */
+div.jsx-3732622660.text-avatar {
+  background-color: #e9a84c !important;
+}
+
+/* ── Notification/message icon links ── */
+a.jsx-972711960.message,
+a.jsx-972711960.interpretation {
+  color: #ffffff !important;
+}
+
+/* ═══════════════════════════════════════════════════════
+   PRIMARY BUTTONS
+═══════════════════════════════════════════════════════ */
+button[class*="primary"]:not([class*="destructive"]):not([class*="secondary"]) {
+  background-color: #0b6e72 !important;
+  border-color: #084f52 !important;
+  color: #ffffff !important;
+}
+button[class*="primary"]:not([class*="destructive"]):not([class*="secondary"]):hover {
+  background-color: #0d8f94 !important;
+  border-color: #0d8f94 !important;
+}
+
+/* ── Focus rings ── */
+input:focus,
+select:focus,
+textarea:focus {
+  outline-color: #0b6e72 !important;
+  border-color: #0b6e72 !important;
+  box-shadow: 0 0 0 3px rgba(11,110,114,0.18) !important;
+}
+
+/* ── Checkboxes and radio ── */
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: #0b6e72 !important;
+}
+
+/* ── Links ── */
+a:not([class*="jsx-1445465036"]):not([class*="jsx-972711960"]) {
+  color: #0b6e72 !important;
+}
+a:not([class*="jsx-1445465036"]):not([class*="jsx-972711960"]):hover {
+  color: #0d8f94 !important;
+}
+
+/* ── Table headers ── */
+thead tr th {
+  background-color: #f5f8f8 !important;
+  color: #084f52 !important;
+  border-bottom: 2px solid #d0e4e5 !important;
+}
+
+/* ── Sidebar active items ── */
+[class*="MenuItem"][aria-selected="true"],
+[class*="menuitem"][aria-current="true"] {
+  border-left: 3px solid #0b6e72 !important;
+  color: #0b6e72 !important;
+  background-color: #e8f5f5 !important;
+}
+
+/* ── Scrollbars ── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #f5f8f8; }
+::-webkit-scrollbar-thumb { background: #d0e4e5; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #6b8d90; }
